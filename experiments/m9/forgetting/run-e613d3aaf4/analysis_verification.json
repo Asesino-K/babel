@@ -1,0 +1,6 @@
+{
+  "verified_bootstrap_intervals": 795,
+  "independent_units": 10,
+  "raw_metrics_and_pair_aggregation_match": true,
+  "method": "Independent NumPy bootstrap, same recorded random seed and group ordering"
+}

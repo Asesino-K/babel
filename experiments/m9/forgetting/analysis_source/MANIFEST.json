@@ -1,0 +1,8 @@
+{
+  "scripts/m9_mechanisms_verify.py": "6cf73fa862456dada9a24dc3ed1ecb0c4345f7297a03b1c98b8b8752c6089263",
+  "scripts/m9_mechanisms_analyze.py": "1231265d0982546402817c2fc65fc04d81987d4a78374fefdfacf808e8470035",
+  "scripts/m9_mechanisms_analysis_verify.py": "4920fdf879ebabb59c2b5cf5b83b03d77cdec208ec7c73a1c8ef6b54a92958c1",
+  "scripts/m9_identity_evaluation.py": "a9bb6f4e140dcf83e59fb1945c1224b59bd5cfe79636ef03ca4bfc80b726faeb",
+  "docs/research/M9_FORGETTING_MECHANISMS.md": "90b1e3d92fa849060841a0c71c5e3fd5301972ce455811c78275d3448a9132a4",
+  "docs/research/M9_E2_EVALUATION_NOTE.md": "7f7bf2afd593c22a31f64dcb7e136ad3be4cc47ae823f34c2d18e6a3d6050468"
+}

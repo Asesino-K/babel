@@ -1,0 +1,2 @@
+# Preserve model weights locally and archive the complete run separately.
+*.pt

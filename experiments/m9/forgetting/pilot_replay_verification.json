@@ -1,0 +1,6 @@
+{
+  "first": "experiments/m9/forgetting/pilot-6f0cc50ec4",
+  "second": "experiments/m9/forgetting/pilot-58a550c23e",
+  "exact_receiver_checkpoints": 21,
+  "exact_step_log_files": 7
+}

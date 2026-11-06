@@ -1,17 +1,15 @@
 # M9 execution status
 
-2026-11-06: **Stage 1 complete; M9 overall incomplete.**
+2026-11-06: **E0–E2 and their statistical analysis complete; stopped at the requested boundary. M9 overall remains incomplete.**
 
-- Phase 0 audit: complete, historical reference means independently reproduced.
-- Phase 1 protocol interference: all ten independent pairs, completed and source-verified. Pearson association CI spans zero; no causal mechanism identified.
-- Phase 2 E0–E4 controlled training: pending; historical replay is not a substitute for new controlled interventions.
-- Phase 3 candidate-conditioned ambiguity: pending; coarse attribute conflict is not a Bayes bound.
-- Phase 4 three-population learning: gated on Phases 1–3 validation, not launched.
-- Phase 6 M9 Observatory: pending validated mechanistic/multiprotocol results; current animation remains intact.
-- Phase 7 final report: pending; no placeholder is represented as completed research.
+- Phase 0/1: completed previously; existing correlation and interval reverified, no repeated research sweep.
+- E0: exact receiver-only historical reproduction, all 100 checkpoint Receiver tensors match; fresh held-out learning curves and every-step logs saved.
+- E1: 0/25/50/75% native rehearsal at fixed 5,000 total updates/presentations. Retention improves with a foreign-exposure/performance tradeoff.
+- E2: same-capacity/no/correct/random partner identity plus incorrect/random evaluation interventions. Correct identity supports final bilingual accuracy; transient native loss and poor novel-combination transfer remain.
+- All ten pairs and AB/BA directions retained: 700,000 updates, 700 formal checkpoints. 6,000 prediction files and 795 statistical intervals independently verified. Two pilots reproduce 21 checkpoint tensors and seven step logs exactly. 87 Python tests pass.
+- Coarse conflict-versus-example-forgetting diagnostic: only two pairs have both strata; descriptive/inconclusive, not a ten-pair mechanistic claim.
+- E3/E4, candidate-conditioned information-limit analysis, multi-protocol experiments and frontend work: **not started**. No automatic continuation.
 
-Evidence: experiments/m9/protocol_interference/run-936f8dc170. Report: M9_PROTOCOL_INTERFERENCE.md. Tests: 85 Python tests pass. Figures: stage1.png/PDF, visually inspected. Pilot failure, valid pilot and full run all retained; no successful-seed selection.
+Report: M9_FORGETTING_MECHANISMS.md. Canonical evidence: experiments/m9/forgetting/run-e613d3aaf4; index: experiments/m9/forgetting/INDEX.json. The full report includes reproduction commands, resource projection versus actual cost, confidence intervals, paired/per-root outputs and limitations. Weights remain local `.pt` artifacts and must be archived with the complete directory; source/code/reports/logs/predictions/manifests are versioned separately.
 
-Next bounded work package is a preregistered E0–E4 pilot and measured training cost projection, before the full ten-root comparison. Partner-ID conditions must receive native as well as foreign training data so identities are learnable; compare true/random/no identities with identical budgets and architecture. Wrong-ID evaluation isolates ID usage. Replay example fractions must count toward the same total training budget. Separate modules must disclose additional parameters and identity requirements, with a capacity-matched shared control. Gradient probes must use independent training-distribution data, not test labels for updates. None of these interventions has yet run.
-
-Source-control caveat: the first historical commit did not exist before M9. M9 commits contain only new M9 work and are not a standalone baseline checkout of M0–M8. The existing workspace and ignored historical outputs must also be archived.
+The next decision should test whether residual identity-free errors reflect candidate-conditioned information ambiguity versus representation/optimization limitations, rather than declare a unique forgetting mechanism from the current behavioral controls. Historical M0–M8 artifacts and the existing animation/site remain unchanged.

@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "pilot": false,
+  "directions": 20,
+  "arms": 7,
+  "updates": 5000,
+  "seconds": 452.1054355000015,
+  "bytes": 287957222,
+  "sources_unchanged": true
+}

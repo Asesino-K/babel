@@ -1,0 +1,6 @@
+{
+  "cpu_minutes": 7.56167798110659,
+  "storage_mb": 225.29783248901367,
+  "method": "per-update loop cost plus per-checkpoint evaluation cost, scaled to 20 directions and unchanged seven arms",
+  "within_gate": true
+}

@@ -1,0 +1,30 @@
+batch_size: 1
+bootstrap_resamples: 10000
+bootstrap_seed: 99500001
+checkpoints:
+- 0
+- 50
+- 200
+- 1000
+- 5000
+clip: 5.0
+learning_rate: 0.001
+m2_run: outputs/m2-cea0c4a9c0e3
+m31_run: outputs/m31-5c14f2171b9c
+max_projected_cpu_minutes: 45
+max_projected_storage_mb: 2048
+native_buffer_seed: 98000001
+pilot_steps: 200
+replay_ratios:
+- 0.0
+- 0.25
+- 0.5
+- 0.75
+schedule_seed: 99000001
+shifted_seed: 97000001
+stage1_run: experiments/m9/protocol_interference/run-936f8dc170
+steps: 5000
+test_seed: 96000001
+test_size: 2400
+validation_seed: 95000001
+validation_size: 480

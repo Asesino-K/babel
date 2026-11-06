@@ -1,0 +1,38 @@
+{
+  "canonical": "experiments/m9/forgetting/run-e613d3aaf4",
+  "scope": "E0-E2 only; E3-E4/multiprotocol/frontend not started",
+  "pilot": "experiments/m9/forgetting/pilot-6f0cc50ec4",
+  "pilot_replay": "experiments/m9/forgetting/pilot-58a550c23e",
+  "status": {
+    "status": "completed",
+    "pilot": false,
+    "directions": 20,
+    "arms": 7,
+    "updates": 5000,
+    "seconds": 452.1054355000015,
+    "bytes": 287957222,
+    "sources_unchanged": true
+  },
+  "verification": {
+    "exact_historical_E0_checkpoints": 100,
+    "verified_prediction_files": 6000,
+    "source_hashes_unchanged": true,
+    "seconds": 39.75040175000322,
+    "directions": 20,
+    "updates_per_arm": 5000
+  },
+  "analysis_verification": {
+    "verified_bootstrap_intervals": 795,
+    "independent_units": 10,
+    "raw_metrics_and_pair_aggregation_match": true,
+    "method": "Independent NumPy bootstrap, same recorded random seed and group ordering"
+  },
+  "checkpoint_archive_required": true,
+  "tracked_weights": false,
+  "pilot_projection": {
+    "cpu_minutes": 7.56167798110659,
+    "storage_mb": 225.29783248901367,
+    "method": "per-update loop cost plus per-checkpoint evaluation cost, scaled to 20 directions and unchanged seven arms",
+    "within_gate": true
+  }
+}
