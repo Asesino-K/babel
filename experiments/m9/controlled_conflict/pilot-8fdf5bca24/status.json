@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "roots": 1,
+  "models": 15,
+  "steps": 200,
+  "seconds": 2.7493934590020217,
+  "bytes": 8237178,
+  "sources_unchanged": true
+}

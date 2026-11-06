@@ -1,0 +1,16 @@
+level,stratum,mean,sd,low,high,roots
+0,all,0.0,0.0,0.0,0.0,10
+0,conflicting,,,,,0
+0,nonconflicting,0.0,0.0,0.0,0.0,10
+1,all,0.25,0.0,0.25,0.25,10
+1,conflicting,1.0,0.0,1.0,1.0,10
+1,nonconflicting,0.0,0.0,0.0,0.0,10
+2,all,0.5,0.0,0.5,0.5,10
+2,conflicting,1.0,0.0,1.0,1.0,10
+2,nonconflicting,0.0,0.0,0.0,0.0,10
+3,all,0.75,0.0,0.75,0.75,10
+3,conflicting,1.0,0.0,1.0,1.0,10
+3,nonconflicting,0.0,0.0,0.0,0.0,10
+4,all,1.0,0.0,1.0,1.0,10
+4,conflicting,1.0,0.0,1.0,1.0,10
+4,nonconflicting,,,,,0

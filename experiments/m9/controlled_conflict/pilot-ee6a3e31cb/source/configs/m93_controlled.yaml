@@ -1,0 +1,18 @@
+roots: [11, 23, 37, 41, 53, 67, 79, 83, 97, 109]
+conflict_counts: [0, 1, 2, 3, 4]
+steps: 2000
+pilot_steps: 200
+batch_size: 32
+learning_rate: 0.001
+clip: 5.0
+checkpoints: [0, 200, 1000, 2000]
+train_context_repetitions: 2
+validation_context_repetitions: 1
+test_context_repetitions: 2
+protocol_seed: 103000000
+training_seed: 104000000
+data_seed: 105000000
+bootstrap_seed: 106000000
+bootstrap_resamples: 10000
+max_projected_minutes: 30
+max_projected_storage_mb: 1024

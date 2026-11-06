@@ -1,0 +1,37 @@
+batch_size: 32
+bootstrap_resamples: 10000
+bootstrap_seed: 106000000
+checkpoints:
+- 0
+- 200
+- 1000
+- 2000
+clip: 5.0
+conflict_counts:
+- 0
+- 1
+- 2
+- 3
+- 4
+data_seed: 105000000
+learning_rate: 0.001
+max_projected_minutes: 30
+max_projected_storage_mb: 1024
+pilot_steps: 200
+protocol_seed: 103000000
+roots:
+- 11
+- 23
+- 37
+- 41
+- 53
+- 67
+- 79
+- 83
+- 97
+- 109
+steps: 2000
+test_context_repetitions: 2
+train_context_repetitions: 2
+training_seed: 104000000
+validation_context_repetitions: 1

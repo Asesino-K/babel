@@ -1,0 +1,11 @@
+{
+  "joint_input_distribution_invariant": true,
+  "distinct_initial_networks": 10,
+  "distinct_protocol_constructions": 10,
+  "representation_arrays_verified": 50,
+  "exact_posterior_enumerations_verified": 50,
+  "root_bootstrap_intervals_verified": 92,
+  "root_units": 10,
+  "final_accuracies_recomputed_from_predictions": true,
+  "confusion_mass_verified": true
+}

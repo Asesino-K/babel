@@ -1,0 +1,7 @@
+{
+  "verified_prediction_files": 80,
+  "identical_initial_models_checked": 15,
+  "actual_conflict_and_exact_oracles_verified": true,
+  "per_batch_frequencies_exact": true,
+  "seconds": 0.6751482499967096
+}

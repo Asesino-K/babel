@@ -39,3 +39,14 @@ def test_balanced_batches_control_realized_message_and_identity_frequencies():
             assert np.unique(token[ix],axis=0,return_counts=True)[1].tolist()==[4]*8
             for source in [0,1]:
                 assert np.bincount(d['random_id'][ix][d['sender'][ix]==source],minlength=2).tolist()==[8,8]
+
+
+def test_joint_message_context_identity_input_law_is_invariant():
+    from collections import Counter
+    d=dataset(92,1);p=construction(77)
+    reference=None
+    for k in range(5):
+        token,_=messages(p,k,d)
+        counts=Counter((int(ctx),int(s),int(r),tuple(m)) for ctx,s,r,m in zip(d['query_context'],d['sender'],d['random_id'],token))
+        if reference is None:reference=counts
+        else:assert counts==reference

@@ -1,0 +1,40 @@
+{
+  "canonical": "experiments/m9/controlled_conflict/run-70f2a959a1",
+  "scope": "M9.3 controlled conflict only; no E3/E4, additional protocols or frontend",
+  "historical_review": "historical_review.txt",
+  "balanced_pilot": "pilot-ee6a3e31cb",
+  "superseded_IID_pilot": "pilot-8fdf5bca24",
+  "status": {
+    "status": "completed",
+    "pilot": false,
+    "roots": 10,
+    "models": 150,
+    "steps": 2000,
+    "seconds": 202.1363950840023,
+    "bytes": 206549791,
+    "sources_unchanged": true
+  },
+  "verification": {
+    "verified_prediction_files": 1600,
+    "identical_initial_models_checked": 150,
+    "actual_conflict_and_exact_oracles_verified": true,
+    "per_batch_frequencies_exact": true,
+    "seconds": 14.51760437500343
+  },
+  "analysis_verification": {
+    "joint_input_distribution_invariant": true,
+    "distinct_initial_networks": 10,
+    "distinct_protocol_constructions": 10,
+    "representation_arrays_verified": 50,
+    "exact_posterior_enumerations_verified": 50,
+    "root_bootstrap_intervals_verified": 92,
+    "root_units": 10,
+    "final_accuracies_recomputed_from_predictions": true,
+    "confusion_mass_verified": true
+  },
+  "weights_retained_locally_not_in_git": true,
+  "representation_probes": 50,
+  "full_training_checkpoints": 600,
+  "initial_state_files": 10,
+  "python_tests_passed": 91
+}

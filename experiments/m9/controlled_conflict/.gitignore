@@ -1,0 +1,2 @@
+# Keep checkpoint weights locally; archive full runs separately with their manifests.
+*.pt

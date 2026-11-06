@@ -1,0 +1,37 @@
+{
+  "benefit_slope": {
+    "mean": 0.5,
+    "sd": 0.0,
+    "low": 0.5,
+    "high": 0.5,
+    "roots": 10
+  },
+  "benefit_endpoint_change": {
+    "mean": 0.5,
+    "sd": 0.0,
+    "low": 0.5,
+    "high": 0.5,
+    "roots": 10
+  },
+  "benefit_vs_random_slope": {
+    "mean": 0.5,
+    "sd": 0.0,
+    "low": 0.5,
+    "high": 0.5,
+    "roots": 10
+  },
+  "benefit_vs_random_endpoint_change": {
+    "mean": 0.5,
+    "sd": 0.0,
+    "low": 0.5,
+    "high": 0.5,
+    "roots": 10
+  },
+  "slope_minus_optimal": {
+    "mean": 0.0,
+    "sd": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "roots": 10
+  }
+}

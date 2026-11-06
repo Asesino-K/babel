@@ -1,0 +1,6 @@
+{
+  "cpu_minutes": 3.193961183761227,
+  "storage_mb": 157.11170196533203,
+  "within_gate": true,
+  "method": "measured per-update training and per-checkpoint inference costs, all 10 roots/15 cells unchanged"
+}
