@@ -1,0 +1,99 @@
+M9_RESEARCH_AUDIT.md 1becb7fff6cc9a92a01d4182fc0c997e42be07193bde26a2778b3850eeacf341
+# M9 research audit — 2026-11-06
+
+## Setup established before new experiments
+
+Read AGENTS.md, PROJECT_GOAL.md, README, canonical registry, scientific protocol, M1 technical specification/M1.5 evaluation correction, M2/M3.1 protocols/reports, M3.2–M8 reports and final research report; inspected agents.py, contact.py, grounding.py, audit.py and M3.1 runner/verifier. Historical approval gates in those reports are superseded by current M9 authorization.
+
+Actual M2 architecture: Sender 10-feature object encoder → 64-dimensional GRUCell → eight-symbol head, three positions. Training samples hard straight-through Gumbel-Softmax; deployment argmax is deterministic. Sender receives target features only, not candidate sets. Receiver embeds IDs, runs a 64-dimensional GRU, embeds four candidates with an MLP and scores dot products. It receives neither target position nor partner ID. Tokens have no assigned meanings.
+
+Canonical founders: outputs/m2-cea0c4a9c0e3/pairs.json, ten independent pair roots, A/B subdirectories each containing checkpoint.pt (sender, receiver, baseline, config). M2 final balanced evaluation: evaluation-ea4ff2188a. M3.1: outputs/m31-5c14f2171b9c, verification.json, metrics.csv, per-direction split NPZs, complete message/prediction CSVs, loss logs and 500 adapted checkpoints. These differ from later single-pair educational/animation records and must not be pooled.
+
+M3.1 C2 freezes both Sender policies and copies the destination Receiver. Every Receiver parameter—message embedding, GRU and object MLP—updates. Adam .001, gradient norm clip 5, one labeled episode and update per distinct event. C0 no learning; C1 exposure without objective; C3 constant-message label supervision; C4 shuffled complete messages. No native replay or partner identity. All conditions are independent copies. Final labels enter scoring after logits, and training labels enter CE after prediction.
+
+Within each receiver/direction, the same final raw objects, labels, positions and order are used across checkpoints and native/foreign conditions. Frozen native/foreign Senders generate their own messages on those identical target observations; messages differ between protocols, but are unchanged before/after Receiver adaptation. The final panel has 2,400 exactly balanced familiar shape-size × position episodes, shared across pair roots. Contact/validation/final/novel streams are separate; split arrays and raw predictions exist. M2's panel differs from M3.1: use M3.1 same-panel C0, not published M2 means, for before/after contrasts.
+
+The reference means 99.10%, 21.28%, 99.09%, 42.44% correspond to M3.1 C0 native, C0 foreign, C2/5000 foreign, C2/5000 native, averaging AB/BA within ten independent pairs. They do not prove catastrophic parameter forgetting: shared-message conflicts and missing partner information are plausible alternatives requiring intervention. Current Sender architecture excludes candidate-conditioned production, but continuous color, texture and many-to-many message associations prevent a fixed-meaning interpretation.
+
+## Verification scope
+
+The new read-only Stage 1 runner reloads original and adapted checkpoints, recomputes all C2 native/foreign predictions at 0/50/200/1000/5000 for all twenty directions, checks saved labels/messages/predictions and metrics, and hashes original source checkpoints before/after. It writes only new M9 directories. It does not invoke the historical verifier, which writes artifact_verification.json inside the old run. Results and verification counts are appended after execution; until then reproduction is pending.
+
+No git baseline exists before M9. Preserve untracked historical source rather than stage it as unrelated new work. M9-only commits cannot reproduce the historical codebase by themselves; archive the complete workspace plus ignored outputs and source hashes. No historical artifact is modified by this audit.
+
+## Executed audit result
+
+Stage 1 run `experiments/m9/protocol_interference/run-936f8dc170` completed in 2.82 seconds on one CPU thread. All ten independent pairs and twenty directions were retained. Exactly 200 C2 native/foreign prediction files at five saved budgets were recomputed with original frozen Senders and reloaded Receivers; labels/messages/predictions match exactly, stored accuracies agree within 1e-7 and all recorded source hashes remain unchanged. Original C0 outputs were not independently replayed here: C2/budget-zero weights equal original Receivers, and historical C0 is the unchanged-original path. No new full-training replay is claimed.
+
+Same-panel means reproduced: 99.09792% native before, 21.28333% foreign before, 99.08958% foreign after, 42.43750% native after. These are historical reproduction, not new M9 adaptation findings. New-source and acquisition/analysis manifests are independently verified by m9_stage1_verify.py. The complete Python suite passes 85 tests. No M0–M8 artifact or frontend file was written.
+
+Failure retained: the first Stage 1 pilot was aborted before model analysis due to overlapping adjacent seed namespaces in rejection sampling. The corrected split passed raw-array disjointness before all new inference. This validity correction is disclosed in preregistration and the interference report.
+
+M9_PROTOCOL_INTERFERENCE.md c0114ef927d43108d298fdcabcf082ea18979eb3df8227d69ff88353333ccc3c
+# M9 Stage 1 — protocol interference
+
+Status: audit and first-stage analysis completed; M9 as a whole remains incomplete. Canonical new run: `experiments/m9/protocol_interference/run-936f8dc170`. This is new analysis of existing independent founders, not new founder training or a causal forgetting experiment.
+
+## Design and information access
+
+All ten independent M2 pairs were included. Each pair supplies two directions, averaged within pair for inference. New calibration and held-out test panels each contain 2,400 familiar-pair × target-position-balanced episodes, with raw arrays saved and complete episodes disjoint. Both Senders receive exactly the same target observations. Same-object message agreement is distinct from marginal distribution overlap. Primary association and split/sample budgets were declared in M9_PREREGISTRATION.md before formal results.
+
+Deployed Senders are deterministic and cannot see candidate sets. Separate train-mode Gumbel diagnostics retain eight sampled messages for each of 256 fixed test objects/population, with explicit seeds; the weights never update. Their sampled conditional entropy is a small-sample downward-biased acquisition-policy diagnostic, not uncertainty in the greedy deployed language. All conditional distributions allow one message to describe multiple attribute categories and multiple messages to describe one category. No single dictionary meaning is imposed.
+
+Attribute T is the six familiar shape-size pairs, represented in the nine-pair schema. Continuous color/texture are not exhaustively identified by T. Complete-message conflict is sum_m min(P_A(m),P_B(m)) × TV(P_A(T|m),P_B(T|m)). Zero conflict for disjoint vocabularies does not mean compatibility: it means no shared-message mass on which this particular conflict statistic operates. Candidate context may resolve some same-message ambiguity. This score is not a lower bound on unavoidable task error.
+
+## Actual results
+
+Pair bootstrap, 10,000 draws; directions/episodes are not independent replicates. Intervals condition on fixed calibration/test panels and the selected historical founders; they do not separately quantify object-panel resampling uncertainty.
+
+| Diagnostic | Pair mean | SD | 95% pair-bootstrap CI |
+|---|---:|---:|---:|
+| Shared-target complete-message agreement | .02771 | .05990 | [.00000, .06667] |
+| Marginal complete-message overlap | .38246 | .21798 | [.25229, .50621] |
+| Overlap-weighted attribute conflict | .35752 | .21420 | [.23124, .48402] |
+| Message-distribution JS divergence (bits) | .59694 | .22617 | [.46909, .73588] |
+| Historical native loss (accuracy fraction) | .56660 | .15197 | [.48092, .65548] |
+
+New held-out panel AA accuracy = 100%, BB = 98.20%, AB = 22.82%, BA = 20.61%. These differ from historical panels and are never substituted into historical claims. `pairs.csv` includes each pair's message entropy, H(M|T), plug-in I(M;T), own/cross attribute-decoder accuracy and unseen-message rates. These plug-in information estimates concern coarse T, are finite-sample biased and do not establish compositionality. The attribute lookup decoder fits only calibration counts; unseen messages fall back to the calibration majority attribute, with explicit unseen rates. Its target-class accuracy is not four-candidate referential accuracy.
+
+`shared_message_attributes.csv` retains all empirical conditional frequencies for messages shared by A/B. Full object arrays, per-population token tables, new task predictions and Gumbel samples are retained. Inspect distributions rather than interpreting the highest-frequency attribute as a fixed lexical meaning.
+
+## Conflict versus retention loss
+
+Predeclared pair-level Pearson r = **.60154**, percentile-bootstrap 95% interval **[−.41783, .93291]**. None of 10,000 resamples was degenerate; the analysis function handles constant resamples explicitly. Leave-one-pair-out estimates range from .39183 to .82475. The interval is wide and includes zero. These data do not establish a stable predictive relationship, let alone that protocol conflict causes forgetting. The coarse score, ten independent pairs, shared architecture and initial protocol quality are relevant limitations. No confound-adjusted causal model or multiplicity-adjusted claim is made. Exploratory Spearman analysis was not executed; it is not silently reported as completed.
+
+## Historical reproduction
+
+Reloaded original Senders and adapted C2 Receivers for twenty directions at budgets 0/50/200/1000/5000; all **200 saved native/foreign prediction tables** match recomputed labels, token messages and predictions exactly. Initial C2 Receiver weights equal original M2 Receiver weights. Recomputed per-direction accuracies match stored metrics within 1e-7. Sources/checkpoints are hash-identical before/after.
+
+Same-panel pair means: native before 99.09792%, foreign before 21.28333%, foreign after 99.08958%, native after 42.43750%. This independently reproduces the supplied rounded references. Only C2 native/foreign paths were replayed here; it is not a new replay of every M3.1 control/novel condition or full training trajectory. C0 equivalence follows unchanged original weights and historical no-contact construction; saved C0 prediction tables were not separately replayed in this run.
+
+## Failures, resources and provenance
+
+The first engineering pilot failed before model analysis: adjacent calibration/test seeds overlapped because balanced rejection sampling increments the seed internally. It remains in its failed directory. The disclosed correction separates namespaces by one million; subsequent one-pair pilot and all-pair run pass disjointness assertions. No population was dropped and no outcome was available at the correction.
+
+The successful one-pair pilot took .92 seconds on one CPU thread; the complete run's actual time is in status.json. No GPU, new training or checkpoint copies were needed. Run data, configs, software versions, raw outputs and acquisition/analysis manifests are retained. Source hashes verify original files remained unchanged. M9 commits intentionally contain only M9 work; the older repository had no baseline commit, so complete reproducibility still requires the historical workspace/artifacts.
+
+## Related work and boundary
+
+[Kirkpatrick et al., 2017](https://doi.org/10.1073/pnas.1611835114) study continual learning with parameter protection. [Lopez-Paz & Ranzato, 2017](https://arxiv.org/abs/1706.08840) introduce Gradient Episodic Memory. They motivate parameter/replay/gradient controls; they do not establish BABEL's mechanism. No novelty or publication-readiness claim is made.
+
+## Reproduction
+
+```sh
+PYTHONPATH=src .venv/bin/python scripts/m9_stage1.py --pilot
+PYTHONPATH=src .venv/bin/python scripts/m9_stage1.py
+PYTHONPATH=src .venv/bin/python scripts/m9_stage1_analyze.py <new-run>
+PYTHONPATH=src .venv/bin/python scripts/m9_stage1_verify.py <new-run>
+```
+
+Fresh execution allocates a new run directory. `stage1.png`/`.pdf` show pair-level association and historical checkpoint means; connecting lines do not assert unrecorded intermediate states. Stage 2 interventions, Stage 3 candidate-conditioned ambiguity estimation, Stage 4 three-population learning, and the M9 Observatory/final report remain pending. The existing animation and public site are unchanged by Stage 1.
+
+{'verified_bootstrap_intervals': 795, 'independent_units': 10, 'raw_metrics_and_pair_aggregation_match': True, 'method': 'Independent NumPy bootstrap, same recorded random seed and group ordering'}
+    metric     mean       low    high
+    native 0.990771  0.977437 1.00000
+   foreign 0.991062  0.978021 1.00000
+   average 0.990917  0.977729 1.00000
+forgetting 0.000021 -0.001187 0.00125
+         treatment       reference split  metric  paired_dz     mean      sd      low     high  pairs
+id_correct@correct id_none@correct  test average   1.584947 0.105208 0.06638 0.066823 0.144573     10
