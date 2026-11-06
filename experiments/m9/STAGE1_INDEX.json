@@ -1,0 +1,26 @@
+{
+  "canonical_stage1": "experiments/m9/protocol_interference/run-936f8dc170",
+  "runs": {
+    "experiments/m9/protocol_interference/pilot-380f1f0c04": {
+      "status": "completed",
+      "pilot": true,
+      "pairs": 1,
+      "historical_prediction_files": 20,
+      "seconds": 0.9166113750034128,
+      "sources_unchanged": true
+    },
+    "experiments/m9/protocol_interference/pilot-dee34959d7": {
+      "status": "failed",
+      "reason": "Adjacent rejection-pool seed namespaces produced overlapping calibration/test episodes; aborted before model analysis."
+    },
+    "experiments/m9/protocol_interference/run-936f8dc170": {
+      "status": "completed",
+      "pilot": false,
+      "pairs": 10,
+      "historical_prediction_files": 200,
+      "seconds": 2.819438334001461,
+      "sources_unchanged": true
+    }
+  },
+  "overall_m9_status": "Stage 1 complete; controlled mechanisms, ambiguity, multiprotocol and UI integration pending"
+}

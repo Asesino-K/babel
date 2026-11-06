@@ -19,3 +19,11 @@ The reference means 99.10%, 21.28%, 99.09%, 42.44% correspond to M3.1 C0 native,
 The new read-only Stage 1 runner reloads original and adapted checkpoints, recomputes all C2 native/foreign predictions at 0/50/200/1000/5000 for all twenty directions, checks saved labels/messages/predictions and metrics, and hashes original source checkpoints before/after. It writes only new M9 directories. It does not invoke the historical verifier, which writes artifact_verification.json inside the old run. Results and verification counts are appended after execution; until then reproduction is pending.
 
 No git baseline exists before M9. Preserve untracked historical source rather than stage it as unrelated new work. M9-only commits cannot reproduce the historical codebase by themselves; archive the complete workspace plus ignored outputs and source hashes. No historical artifact is modified by this audit.
+
+## Executed audit result
+
+Stage 1 run `experiments/m9/protocol_interference/run-936f8dc170` completed in 2.82 seconds on one CPU thread. All ten independent pairs and twenty directions were retained. Exactly 200 C2 native/foreign prediction files at five saved budgets were recomputed with original frozen Senders and reloaded Receivers; labels/messages/predictions match exactly, stored accuracies agree within 1e-7 and all recorded source hashes remain unchanged. Original C0 outputs were not independently replayed here: C2/budget-zero weights equal original Receivers, and historical C0 is the unchanged-original path. No new full-training replay is claimed.
+
+Same-panel means reproduced: 99.09792% native before, 21.28333% foreign before, 99.08958% foreign after, 42.43750% native after. These are historical reproduction, not new M9 adaptation findings. New-source and acquisition/analysis manifests are independently verified by m9_stage1_verify.py. The complete Python suite passes 85 tests. No M0–M8 artifact or frontend file was written.
+
+Failure retained: the first Stage 1 pilot was aborted before model analysis due to overlapping adjacent seed namespaces in rejection sampling. The corrected split passed raw-array disjointness before all new inference. This validity correction is disclosed in preregistration and the interference report.

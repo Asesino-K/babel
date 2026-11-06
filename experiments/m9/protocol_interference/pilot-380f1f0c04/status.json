@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "pilot": true,
+  "pairs": 1,
+  "historical_prediction_files": 20,
+  "seconds": 0.9166113750034128,
+  "sources_unchanged": true
+}

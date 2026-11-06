@@ -1,0 +1,10 @@
+{
+  "pearson_r": null,
+  "low": null,
+  "high": null,
+  "independent_pairs": 1,
+  "invalid_bootstrap_resamples": 10000,
+  "leave_one_pair_out": [
+    null
+  ]
+}

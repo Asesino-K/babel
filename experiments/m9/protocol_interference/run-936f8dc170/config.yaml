@@ -1,0 +1,9 @@
+bootstrap_resamples: 10000
+bootstrap_seed: 90420003
+calibration_seed: 90420001
+episodes: 2400
+m2_run: outputs/m2-cea0c4a9c0e3
+m31_run: outputs/m31-5c14f2171b9c
+stochastic_draws: 8
+stochastic_objects: 256
+test_seed: 91420001
