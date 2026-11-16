@@ -1,0 +1,20 @@
+{
+  "per_pair.csv": "bb1c5b59e66fba4843ed6a44578d2abe4351e1b041b612f717cc94fda2de8a2f",
+  "summary.csv": "73ee62418a447316bb22a32f63ed837ba30c840db8fff3f20f224c676240212f",
+  "evaluation_verification.json": "26649daa213629f27b92e354bd42e317a1752aa3a888815456e70cc97d2e7a7f",
+  "efficiency_summary.csv": "cbbac28ad59029db488d609eca4655f77a88ad207c9876fa593442a4a9f7c5d1",
+  "learning_curves.png": "51cf1a2ecfba293ca719c11885847d7cc056436a9e73ce57db32555df68953d1",
+  "observable_evidence.csv": "3d28c253cb599c2f6926f87920c1a19c3db48f0246d5b40ac943f52b57d005d7",
+  "analysis_scope.json": "65f79149e7414d6ba8f7fce81c5bfd3a30f6cde4254cddaf54cb22d1dd60701a",
+  "paired_contrasts.csv": "f5e8e5ff2b99d1545801655c0749fa58761b7e79cd2177ac124aa7ea06df2fe1",
+  "sample_efficiency.csv": "58bcd270a0f0c220b595311d8621923d86e55aca1d2930b63abe2de86948bf92",
+  "verification.json": "3f07caa1134a36a208749587155af47d98b3d11b43f968a6d6d8eb0146d17641",
+  "control_summary.csv": "30c72a36d32ba7c58b901b0a33edfa2d118b4420ad82f900662a557ffa800e5a",
+  "analysis_stdout.txt": "0b32eaaf377f8da3b97c3c54124e9cea4767602e4e196280c103719e7e598406",
+  "per_pair_controls.csv": "52ff3c4e471c345d7a22b78fe1cdd968fb27f375df7882448d209b645d4c1789",
+  "analysis_source/scripts/m10_verify.py": "58f8a1f3a7377eee4f8c226449c0f956464a35403e5698e2be221c806091d2b5",
+  "analysis_source/scripts/m10_verify_evaluation.py": "c8abe9fe253452cff3a4a48937a234029ab016e47fb839af09abb3693356b0ab",
+  "analysis_source/scripts/m10_analyze.py": "f298e799620eed91ed1b344f41bdf24c816b128aee102af3b3b0793c14d3e4cd",
+  "analysis_source/docs/research/M10_TRACE_SCHEMA.md": "62113adbfcb79420de42b4d4f2c001005366f0bf64efbb378fea180bd60eaf29",
+  "analysis_source/docs/research/M10_LANGUAGE_ACQUISITION.md": "851f601f4a0ddfed38628ed52d3ebb36e5497bfbaba97bb5ff70692610255413"
+}

@@ -1,0 +1,7 @@
+{
+  "unit": "founder pair; AB/BA averaged within pair",
+  "pairs": 10,
+  "resamples": 2000,
+  "interval": "marginal percentile bootstrap; fixed panels; no multiple-testing adjustment",
+  "test_selection": false
+}

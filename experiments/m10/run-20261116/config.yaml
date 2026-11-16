@@ -1,0 +1,30 @@
+action_seed: 102000001
+arms:
+- frozen
+- observation
+- interaction
+- teaching
+- teaching_replay25
+bootstrap_resamples: 2000
+bootstrap_seed: 106000001
+checkpoints:
+- 0
+- 100
+- 500
+- 1000
+clip: 5.0
+group_size: 3
+learning_rate: 0.001
+m2_run: outputs/m2-cea0c4a9c0e3
+max_cpu_minutes: 20
+max_storage_mb: 2048
+novel_seed: 105000001
+novel_size: 480
+partner_conditioning: false
+pilot_steps: 100
+steps: 1000
+test_seed: 104000001
+test_size: 240
+train_seed: 101000001
+validation_seed: 103000001
+validation_size: 48

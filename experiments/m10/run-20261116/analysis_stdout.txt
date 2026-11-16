@@ -1,0 +1,26 @@
+              arm  step       metric     mean      low     high  pairs
+           frozen  1000      foreign 0.206042 0.142495 0.272089     10
+           frozen  1000       native 0.991042 0.977708 1.000000     10
+           frozen  1000      average 0.598542 0.569685 0.628859     10
+           frozen  1000   forgetting 0.000000 0.000000 0.000000     10
+           frozen  1000 foreign_gain 0.000000 0.000000 0.000000     10
+      interaction  1000      foreign 0.707292 0.632917 0.786464     10
+      interaction  1000       native 0.503958 0.411229 0.592510     10
+      interaction  1000      average 0.605625 0.545417 0.656667     10
+      interaction  1000   forgetting 0.487083 0.391870 0.590010     10
+      interaction  1000 foreign_gain 0.501250 0.397500 0.608760     10
+      observation  1000      foreign 0.978125 0.952917 0.999583     10
+      observation  1000       native 0.401875 0.309156 0.490641     10
+      observation  1000      average 0.690000 0.648854 0.726984     10
+      observation  1000   forgetting 0.589167 0.488953 0.682922     10
+      observation  1000 foreign_gain 0.772083 0.692083 0.851875     10
+         teaching  1000      foreign 0.989583 0.974583 1.000000     10
+         teaching  1000       native 0.432708 0.343328 0.523776     10
+         teaching  1000      average 0.711146 0.664370 0.749375     10
+         teaching  1000   forgetting 0.558333 0.463120 0.660000     10
+         teaching  1000 foreign_gain 0.783542 0.706453 0.850422     10
+teaching_replay25  1000      foreign 0.962292 0.945620 0.979375     10
+teaching_replay25  1000       native 0.744792 0.672286 0.801255     10
+teaching_replay25  1000      average 0.853542 0.819057 0.880521     10
+teaching_replay25  1000   forgetting 0.246250 0.182083 0.321875     10
+teaching_replay25  1000 foreign_gain 0.756250 0.679990 0.827089     10

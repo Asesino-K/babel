@@ -1,0 +1,10 @@
+# Full local training arrays, per-event traces and model binaries are retained on disk.
+pilot-*/
+run-*/
+!run-20261116/
+run-20261116/*
+!run-20261116/*.csv
+!run-20261116/*.json
+!run-20261116/config.yaml
+!run-20261116/learning_curves.png
+!run-20261116/analysis_stdout.txt

@@ -1,0 +1,27 @@
+{
+  "canonical": "experiments/m10/run-20261116",
+  "pilot": "experiments/m10/pilot-20261116",
+  "config": "configs/m10_acquisition.yaml",
+  "status": {
+    "status": "completed",
+    "pilot": false,
+    "seconds": 105.8567712919903,
+    "bytes": 255315690,
+    "pairs": 10,
+    "steps": 1000,
+    "sources_unchanged": true
+  },
+  "verification": {
+    "interactions": 100000,
+    "exact_parameter_updates_replayed": 100000,
+    "metric_rows": 12000,
+    "source_hashes_unchanged": true,
+    "observation_feedback_boundaries": true
+  },
+  "evaluation_verification": {
+    "checkpoint_control_prediction_arrays_exact": 7200,
+    "source_senders_recomputed": 20
+  },
+  "manifest_sha256": "e440405cc6a9c4297a23afd8c6ffbc110a12fa3cde4a6e489cbe84ebcdedefc7",
+  "analysis_manifest_sha256": "105915795901b0ce817d73a827530a4ac10dfd25ff10235a94c733a059c64cf8"
+}

@@ -1,0 +1,7 @@
+{
+  "interactions": 100000,
+  "exact_parameter_updates_replayed": 100000,
+  "metric_rows": 12000,
+  "source_hashes_unchanged": true,
+  "observation_feedback_boundaries": true
+}

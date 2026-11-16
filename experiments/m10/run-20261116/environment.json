@@ -1,0 +1,7 @@
+{
+  "python": "3.13.13",
+  "torch": "2.12.1",
+  "numpy": "2.4.4",
+  "threads": 1,
+  "device": "cpu"
+}
