@@ -1,0 +1,84 @@
+{
+  "entry": "https://lumenchen.com/projects/course-works/babel/",
+  "checks": [
+    "All six staged events match source tokens, probabilities and sampled action",
+    "Feedback and optional evaluator annotations never precede choice",
+    "Cross-chunk forward/backward seek, next, previous, explicit seek and restart are exact",
+    "Play/pause/speed and stream resets work",
+    "All five conditions, both populations, alternate pair and native replay display actual records",
+    "Message/case filters use indexed real outcomes",
+    "Fixed-input beliefs match same source example at all four checkpoints",
+    "Missing checkpoint is explicit; no future probabilities reused",
+    "Novel failures and native held-out examples selectable",
+    "Five-method endpoint table matches computed M10 dataset",
+    "M9 and M10 retention are separate archives",
+    "768/390px layouts have no document overflow",
+    "Reduced motion and keyboard focus verified",
+    "Historical neural navigation and browser Back preserved",
+    "Corrupt chunk rejected; explicit retry recovers",
+    "Bounded initial fetch and real playback frame timing recorded",
+    "No uncaught browser errors"
+  ],
+  "screenshots": [
+    "docs/visualization/screenshots/acquisition/first-contact-choice-desktop.png",
+    "docs/visualization/screenshots/acquisition/first-contact-feedback-update.png",
+    "docs/visualization/screenshots/acquisition/technical-quantities.png",
+    "docs/visualization/screenshots/acquisition/condition-frozen.png",
+    "docs/visualization/screenshots/acquisition/condition-observation.png",
+    "docs/visualization/screenshots/acquisition/condition-interaction.png",
+    "docs/visualization/screenshots/acquisition/condition-teaching.png",
+    "docs/visualization/screenshots/acquisition/condition-teaching_replay25.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-checkpoints.png",
+    "docs/visualization/screenshots/acquisition/missing-checkpoint.png",
+    "docs/visualization/screenshots/acquisition/generalization-failure.png",
+    "docs/visualization/screenshots/acquisition/native-fixed-input.png",
+    "docs/visualization/screenshots/acquisition/methods-cohort-curves.png",
+    "docs/visualization/screenshots/acquisition/controls-generalization.png",
+    "docs/visualization/screenshots/acquisition/initial-method-comparison.png",
+    "docs/visualization/screenshots/acquisition/m9-independent-retention.png",
+    "docs/visualization/screenshots/acquisition/m10-native-forgetting.png",
+    "docs/visualization/screenshots/acquisition/interaction-replay-768.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-beliefs-768.png",
+    "docs/visualization/screenshots/acquisition/learning-methods-768.png",
+    "docs/visualization/screenshots/acquisition/native-forgetting-768.png",
+    "docs/visualization/screenshots/acquisition/interaction-replay-390.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-beliefs-390.png",
+    "docs/visualization/screenshots/acquisition/learning-methods-390.png",
+    "docs/visualization/screenshots/acquisition/native-forgetting-390.png"
+  ],
+  "performance": {
+    "initialAcquisitionRequests": [
+      "./acquisition/index.json",
+      "./acquisition/streams.json",
+      "./acquisition/curves.json",
+      "./acquisition/controls.json",
+      "./acquisition/11-AB/interaction/cases.json",
+      "./acquisition/11-AB/interaction/0.json",
+      "https://lumenchen.com/projects/course-works/babel/acquisition/index.json"
+    ],
+    "frameTiming": {
+      "samples": 120,
+      "medianMs": 16.69999999999709,
+      "p95Ms": 16.799999999995634
+    },
+    "distinctChunksFetched": 13
+  },
+  "runtime": [
+    {
+      "name": "index.html",
+      "sha256": "775ed40ef6eee0b62daccdef4d3b85b93327127985d482d40f11b22b2472ca7b"
+    },
+    {
+      "name": "acquisition/index.json",
+      "sha256": "840a25c9c16015ac447057bd8a9e40aefe1c1b57855672e917737b5aa9e8ddf6"
+    },
+    {
+      "name": "assets/index-Bc_VFENB.js",
+      "sha256": "974180229e84cc5475b3756d770ef949e9b990723ae3c48e572257668841fd5d"
+    },
+    {
+      "name": "assets/index-BuGqZpwv.css",
+      "sha256": "41282ced2c89fbadf667c47956db0064897046360f860020158b82f11bb1e216"
+    }
+  ]
+}

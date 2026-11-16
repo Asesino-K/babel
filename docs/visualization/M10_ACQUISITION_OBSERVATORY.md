@@ -80,3 +80,36 @@ Remote safety check before synchronization confirmed the personal site's current
 Additional historical regression: the existing `verify_laboratory_browser.mjs` was run unchanged except for a temporary output-directory override to `screenshots/acquisition-regression/` so old screenshots were preserved. All six historical Laboratory/Genesis/Atlas/First Contact/Protocol/Evolution rooms passed actual control/data checks at1440,768 and390px, including source probabilities, label gating, frozen replay, navigation/Back, reduced motion and corrupt-data retry. The report is `screenshots/acquisition-regression/verification.json`.
 
 Synchronization backup: `/var/folders/jw/vdkzqhxn7lv3lf4dxx41xs140000gn/T/babel-release-rijjn6gi`.2,238 BABEL runtime files (including2,205 acquisition JSON files) were hash-verified and copied into the existing deployment package. Full original M0–M10 model/data artifacts remain local and unchanged.
+
+Publication: the complete data release uploaded2,208 new/modified BABEL assets and produced Worker version `5d491769-0aa3-463b-97ab-a7716d467e00`. A final readability refinement reduced crowded M9 x-axis labels to0/1000/5000 while retaining all five measured points/intervals, followed by a2-file HTML/JavaScript patch. Final Worker version: `df53383a-d521-4a4d-9d55-343dff51cb51`; patch backup: `/var/folders/jw/vdkzqhxn7lv3lf4dxx41xs140000gn/T/babel-release-fadrnxjw`.
+
+Live entry: https://lumenchen.com/projects/course-works/babel/?simulator=acquisition . Access through Projects → Course Works → BABEL → Language Acquisition is preserved through the existing site entry. No personal-site source rebuild or unrelated page redesign was performed.
+
+Phone usability refinement: final screenshot review found that inherited navigation behavior could leave two acquisition tabs outside the visible strip. The room now explicitly lays out its four subviews as a two-row grid on phones, with all four buttons within the390px viewport and at least44px tall. Wide tables have a visible swipe instruction. The browser verifier now asserts each tab's actual bounds and touch height rather than merely clicking offscreen DOM elements. These are scoped corrections, not changes to historical room navigation.
+
+Production verification: `verify_acquisition_publication.mjs` independently downloaded and discarded the first/final chunk of every one of100 streams (200 chunks), checked exact release hashes and interaction endpoints1–50/951–1000. See `M10_ACQUISITION_LIVE_ASSETS.json`. Full production UI verification additionally checks served HTML/CSS/JavaScript/manifest hashes and the active script URL. Its explicit hash probe adds an extra manifest request beyond the application's six initial data requests; it is not an extra history load by the application. A real network-delay issue in the test harness was corrected by waiting for the exact episode ID before comparing record data; the UI itself already showed a loading state and suspended playback while a chunk was unavailable.
+
+Final production version after phone navigation correction: `ccb2be9c-891a-497f-9fa7-ed8dc2dcd621`. Backup: `/var/folders/jw/vdkzqhxn7lv3lf4dxx41xs140000gn/T/babel-release-zg9z2xd_`. The final live browser run passes all17 functional/scientific/performance checks, verifies current HTML/CSS/JavaScript/index bytes and active script, and asserts all four tabs are within viewport bounds with44px minimum height at768/390px. No uncaught errors. Final45 frontend tests pass again after the correction. Actual-domain screenshots and `verification-live.json` now show the final published version. The local pre-publication report and recording remain as independent evidence.
+
+## Final acceptance audit
+
+| Requirement | Authoritative evidence | Result |
+|---|---|---|
+| Dedicated integrated section; real A/B populations and five conditions | Simulator navigation, Acquisition selectors; live six-stage UI/source comparisons | Pass |
+| Actual tokens, contexts, choices, confidence, feedback and updates | All100,000 export/source comparisons; source-matched browser checks; staged scene | Pass |
+| Learner access separate from viewer truth | visibleAcquisition unit tests; browser label gating before/after choice; technical-mode checks | Pass |
+| Play/pause, previous/next, direct seek, timeline, speeds, restart | Pure reducer tests and cross-chunk forward/backward real-browser exercise | Pass |
+| Ten pairs, both directions, correct scope switching |100 descriptor/schema tests; source validation; alternate-pair/direction browser tests;200 live boundary chunks | Pass |
+| Bounded lazy histories and stable historical state |50-row chunks; six-file LRU tests; stale-request guards; measured initial requests; no whole-history load | Pass |
+| Fixed-input belief comparison; unavailable stages | Source-aligned24-example excerpts at four checkpoints;250-checkpoint explicit unavailable state | Pass, documented excerpt |
+| Learning methods and uncertainty from data | Raw-evaluation mean recomputation, curve/control export tests and rendered endpoint comparisons | Pass |
+| Early/middle/late, successful/failed/changed/no-change/message cases | Complete ordered case indexes verified against source JSONL; browser case/message selection | Pass |
+| Weak generalization visible | Mixed-novel failure selection and separate novel-target control table | Pass |
+| Foreign gains/native losses/replay; separate M9 provenance | Dedicated forgetting view and M9 archive selector; independent existing M9 sources/hash check | Pass |
+| Scientific categories; no invented activations/probabilities | Scope labels, exact copies/source hashes, no activations implementation, missing-state handling | Pass |
+| Readable responsive UI and purposeful reduced motion | Final1440/768/390 screenshot inspection, four-tab bounds, contained numeric tables, reduced-motion/focus assertions | Pass |
+| Existing functionality preserved |98 Python and45 frontend tests; all six historical rooms' browser regression | Pass |
+| Production build, screenshots, documentation and commits | TypeScript/Vite build,25 main-state screenshots, actual recording, this document and separated Git commits | Pass |
+| No new research or unrelated redesign | Only acquisition export/model/UI/navigation/deployment support and verification; all historical archives hash-checked | Pass |
+
+The fixed-input inspector deliberately exposes a source-ordered24-example excerpt, not every evaluation episode. Full-panel statistics and raw research files remain available in the source archive. This is a recorded experiment replay, not live acquisition training; frontend playback does not modify the experiment. These are documented scope limits, not nonfunctional controls.
