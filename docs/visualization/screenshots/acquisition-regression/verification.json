@@ -1,0 +1,39 @@
+{
+  "entry": "http://127.0.0.1:5187/",
+  "checks": [
+    "Neural tensor equals exact recorded state; token/choice/label gating; after-update values withheld; play/pause deterministic",
+    "Genesis exact per-update messages; arbitrary objects expose only two saved weights; changing population resets timeline",
+    "Atlas all four pairings, shared target selection and partner swap; frozen playback ends at evaluation, no training stages",
+    "M9 selected checkpoint actual probabilities, ten-pair means, replay and identity arms, native/foreign switch",
+    "Dictionary no-match state is explicit; full-panel counts covered by data tests",
+    "Generations, teaching controls, graph topology and direct/indirect pair inspection work",
+    "Six modules rendered at 1440, 768 and 390; no document overflow or clipped inspector",
+    "Reduced motion, visible keyboard focus, room navigation and browser Back verified",
+    "Corrupt asset rejected by SHA-256; retry recovers after transport correction",
+    "No uncaught browser errors"
+  ],
+  "screenshots": [
+    "docs/visualization/screenshots/acquisition-regression/neural-technical-desktop.png",
+    "docs/visualization/screenshots/acquisition-regression/neural-update-desktop.png",
+    "docs/visualization/screenshots/acquisition-regression/network-desktop.png",
+    "docs/visualization/screenshots/acquisition-regression/neural-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/genesis-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/atlas-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/first-contact-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/protocol-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/evolution-1440.png",
+    "docs/visualization/screenshots/acquisition-regression/neural-768.png",
+    "docs/visualization/screenshots/acquisition-regression/genesis-768.png",
+    "docs/visualization/screenshots/acquisition-regression/atlas-768.png",
+    "docs/visualization/screenshots/acquisition-regression/first-contact-768.png",
+    "docs/visualization/screenshots/acquisition-regression/protocol-768.png",
+    "docs/visualization/screenshots/acquisition-regression/evolution-768.png",
+    "docs/visualization/screenshots/acquisition-regression/neural-390.png",
+    "docs/visualization/screenshots/acquisition-regression/genesis-390.png",
+    "docs/visualization/screenshots/acquisition-regression/atlas-390.png",
+    "docs/visualization/screenshots/acquisition-regression/first-contact-390.png",
+    "docs/visualization/screenshots/acquisition-regression/protocol-390.png",
+    "docs/visualization/screenshots/acquisition-regression/evolution-390.png"
+  ],
+  "performance": {}
+}

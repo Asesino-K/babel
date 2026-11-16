@@ -1,0 +1,69 @@
+{
+  "entry": "http://127.0.0.1:5187/",
+  "checks": [
+    "All six staged events match source tokens, probabilities and sampled action",
+    "Feedback and optional evaluator annotations never precede choice",
+    "Cross-chunk forward/backward seek, next, previous, explicit seek and restart are exact",
+    "Play/pause/speed and stream resets work",
+    "All five conditions, both populations, alternate pair and native replay display actual records",
+    "Message/case filters use indexed real outcomes",
+    "Fixed-input beliefs match same source example at all four checkpoints",
+    "Missing checkpoint is explicit; no future probabilities reused",
+    "Novel failures and native held-out examples selectable",
+    "Five-method endpoint table matches computed M10 dataset",
+    "M9 and M10 retention are separate archives",
+    "768/390px layouts have no document overflow",
+    "Reduced motion and keyboard focus verified",
+    "Historical neural navigation and browser Back preserved",
+    "Corrupt chunk rejected; explicit retry recovers",
+    "Bounded initial fetch and real playback frame timing recorded",
+    "No uncaught browser errors"
+  ],
+  "screenshots": [
+    "docs/visualization/screenshots/acquisition/first-contact-choice-desktop.png",
+    "docs/visualization/screenshots/acquisition/first-contact-feedback-update.png",
+    "docs/visualization/screenshots/acquisition/technical-quantities.png",
+    "docs/visualization/screenshots/acquisition/condition-frozen.png",
+    "docs/visualization/screenshots/acquisition/condition-observation.png",
+    "docs/visualization/screenshots/acquisition/condition-interaction.png",
+    "docs/visualization/screenshots/acquisition/condition-teaching.png",
+    "docs/visualization/screenshots/acquisition/condition-teaching_replay25.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-checkpoints.png",
+    "docs/visualization/screenshots/acquisition/missing-checkpoint.png",
+    "docs/visualization/screenshots/acquisition/generalization-failure.png",
+    "docs/visualization/screenshots/acquisition/native-fixed-input.png",
+    "docs/visualization/screenshots/acquisition/methods-cohort-curves.png",
+    "docs/visualization/screenshots/acquisition/controls-generalization.png",
+    "docs/visualization/screenshots/acquisition/initial-method-comparison.png",
+    "docs/visualization/screenshots/acquisition/m9-independent-retention.png",
+    "docs/visualization/screenshots/acquisition/m10-native-forgetting.png",
+    "docs/visualization/screenshots/acquisition/interaction-replay-768.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-beliefs-768.png",
+    "docs/visualization/screenshots/acquisition/learning-methods-768.png",
+    "docs/visualization/screenshots/acquisition/native-forgetting-768.png",
+    "docs/visualization/screenshots/acquisition/interaction-replay-390.png",
+    "docs/visualization/screenshots/acquisition/fixed-input-beliefs-390.png",
+    "docs/visualization/screenshots/acquisition/learning-methods-390.png",
+    "docs/visualization/screenshots/acquisition/native-forgetting-390.png"
+  ],
+  "performance": {
+    "initialAcquisitionRequests": [
+      "./acquisition/index.json",
+      "./acquisition/streams.json",
+      "./acquisition/curves.json",
+      "./acquisition/controls.json",
+      "./acquisition/11-AB/interaction/cases.json",
+      "./acquisition/11-AB/interaction/0.json"
+    ],
+    "frameTiming": {
+      "samples": 120,
+      "medianMs": 16.700000000000728,
+      "p95Ms": 16.700000000000728
+    },
+    "distinctChunksFetched": 13
+  },
+  "video": {
+    "frames": 52,
+    "seconds": 6.499813795089722
+  }
+}
