@@ -1,0 +1,28 @@
+# M11 — Emergent Teaching
+
+## Protocol recorded before valid pilot
+
+Scope: example selection, not a Translator, new language model, multi-generation transmission or frontend redesign. Genuine foreign messages come from frozen learned M2 Senders. M10 and M9 outputs remain read-only.
+
+M10 report and acquisition/Observatory implementation inspected: M10 acquisition often preserves insufficient native comprehension to justify assuming bilingual competence. Use M9 id_correct final checkpoints as explicitly partner-conditioned, replay-trained controlled teacher candidates. This is a different teacher architecture/information condition, not an M10 result. Independently require native AND foreign accuracy≥.90 on480 dedicated qualification scenes before inclusion. All ten founder pairs are audited, exclusions retained. No test-based teacher selection.
+
+Ten founders are unique independent dyads. Use AB direction only, prespecified. The first six founder pairs train a shared teaching policy; final four are the primary unseen-student transfer panel. Seen students remain descriptive. Eligibility can reduce these counts and will be disclosed, never replaced. Inference resamples founder pairs, not episodes or students from one founder. Small unseen sample and teacher qualification conditioning limit claims.
+
+Teacher has a frozen bilingual Receiver; it labels demonstrations using its own foreign-protocol prediction, not private pool ground truth. Its labels may be wrong. Environment provides a genuine Sender message and candidate set; only the student optimizer updates student parameters. Teacher policy cannot access final evaluation labels/results, student IDs, seed, target indices or embeddings. Student predictions precede demonstration feedback. A fresh copy of the same native checkpoint initializes every strategy. Teacher/source fingerprints must remain unchanged.
+
+T0 uniform random, T1 empirical training-pool message frequency, T2 maximum observed normalized student entropy, T3 bounded neural contextual selection policy with REINFORCE. Inputs: candidate entropy, frequency, repetition count, progress and previous teacher-agreement feedback. All arms receive identical8-scene query slates per step and identical uncertainty query budgets. T0_information deliberately ignores these same information fields and must reproduce T0 exactly. No hidden accuracy estimates enter uncertainty. Student feedback is agreement with the teacher's demonstrated referent, not private evaluator correctness.
+
+T3 meta-training resets students each episode and rewards foreign validation gain after the fixed teaching budget; validation labels enter a detached optimizer reward, never policy forward inputs. Test/novel panels never provide reward or model selection. One fixed policy, no test tuning. This is machine teaching by selecting demonstrations, not learned symbol meanings or autonomous natural-language pedagogy.
+
+Matched total64 demonstrations and64 student Adam steps per condition, lr.001, identical initial checkpoints and pool distributions, no extra native replay. Retention loss remains measured, not assumed solved. Candidate queries are additional information and computational work, matched across strategies and separate from teaching budget. Meta-training costs are additional and reported separately. Twelve policy episodes per eligible training founder, no early stopping. Policy lr.01. Frozen policy at evaluation.
+
+Qualification480, teaching pool120, reward-validation72, final IID240, mixed-novel480; separate seeds. Independent finite pools are deterministic and test sets fixed. Exact scene-disjointness will be verified. Novel panel reports novel-target stratum separately because pooled accuracy can conceal shortcut use.
+
+Pilot: one founder,16 demonstrations/arm,2 policy episodes. Preliminary estimate from M10's CPU implementation suggests under a minute for pilot and minutes for the bounded full run; measure actual pilot and use conservative projection before launch. Stop if projected full CPU>20minutes or storage>2048MiB. Pilot failure means diagnosing the cause, not increasing compute. Initial pilot failed before training due panel divisibility; saved failed status. Input sizes were corrected to valid multiples of24 before the first valid pilot, with the correction announced.
+
+Trace schema babel-teaching-v1 is additive: separate JSONL, no M10 schema mutation. Includes hashed teacher/student identity for provenance only, slate observations, decision, message, scene, student pre/post beliefs, post-choice teacher demonstration, update fingerprints and losses. Held-out metrics are separate evaluation records and never policy inputs. Reproduction script and source hashes accompany runs.
+
+## Status
+Implementation and verification in progress. No results claimed yet.
+
+Before formal run: add two diagnostic frozen-policy ablations under the same budget. T3_no_history removes repetition/progress/previous agreement, retaining uncertainty/frequency. T3_static retains only empirical message frequency. Compare T3 with these interventions to separate history dependence and current uncertainty use from selecting easy/common examples. These are supplemental conditions, not extra training or tuned policies. Save held-out curves at0/1/half/final budget; AUC and first observed80% crossing are coarse-grid, right-censored metrics. Pilot before this extension completed in0.86s; conservative full estimate3.45minutes plus bounded ablation/evaluation work, below20minutes. A test failure compared different strategy-name metadata literally; corrected it to compare all substantive events and exact final weights.
