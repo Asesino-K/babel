@@ -59,3 +59,24 @@ def test_deterministic_student_isolation_and_budget():
     assert len(la)==4 and sum(r['optimizer_steps'] for r in la)==4
     assert fingerprint(base)==before
     assert all('labels' not in row['feedback'] for row in la)
+
+
+def test_m10_observation_schema_remains_compatible():
+    from babel.acquisition import Observation, acquisition_loss
+    assert [f.name for f in fields(Observation)]==['episode_id','group_id','sender_id','learner_id','candidates','message']
+    scores=torch.tensor([[1.,2.,3.,4.]],requires_grad=True)
+    assert float(acquisition_loss(scores,None,{},'observation',torch.ones(1,4,dtype=torch.bool),0.).detach())==0.
+
+
+def test_history_and_static_ablation_use_same_student_budget():
+    import importlib.util
+    spec=importlib.util.spec_from_file_location('m11','scripts/m11_teach.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    sender,base,d=fixture();policy=TeachingPolicy();c={'student_lr':.001,'choice_size':8}
+    for strategy in ['T3','T3_no_history','T3_static']:
+        _,_,events=module.episode(base,base,sender,d,policy,strategy,4,c,99)
+        assert len(events)==4
+        if strategy!='T3':
+            for event in events:
+                features=torch.tensor(event['policy_observation'])
+                assert torch.count_nonzero(features[:,2:])==0
+                if strategy=='T3_static':assert torch.count_nonzero(features[:,0])==0

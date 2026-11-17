@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "student_runs_replayed": 63,
+  "exact_update_replay": true,
+  "panels_disjoint": true,
+  "source_hashes_unchanged": true,
+  "matched_information_random_control_exact": true
+}

@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import torch
 from babel.data import encode
-from babel.contact import fingerprint
+from babel.contact import fingerprint, load
 from babel.agents import Receiver
 
 
@@ -32,9 +32,18 @@ def verify(root):
             label=torch.tensor([event['feedback']['teacher_referent']]);opt.zero_grad();torch.nn.functional.cross_entropy(scores,label).backward();opt.step()
             assert fingerprint(model)==event['after']
         for k,v in model.state_dict().items():torch.testing.assert_close(v,saved['final'][k],rtol=0,atol=0)
+        pair=int(path.parent.parent.name)
+        founder=next(p for p in json.loads(Path(provenance['config']['pairs']).read_text()) if p['pair_seed']==pair)
+        foreign_sender=load(Path(founder['A'])/'checkpoint.pt')[0]
+        native_sender=load(Path(founder['B'])/'checkpoint.pt')[0]
         pred=np.load(path.parent/'predictions.npz');evaluation=json.loads((path.parent/'evaluation.json').read_text())
         for name in ['native','foreign','novel']:
             labels=datasets['novel' if name=='novel' else 'test'][1]
+            raw=datasets['novel' if name=='novel' else 'test'][0]
+            candidates=encode(raw);target=candidates[torch.arange(len(labels)),torch.tensor(labels)]
+            sender=native_sender if name=='native' else foreign_sender
+            with torch.no_grad(): calculated=model(candidates,sender.tokens(target)).softmax(-1).numpy()
+            np.testing.assert_array_equal(calculated,pred[name])
             accuracy=float((pred[name].argmax(-1)==labels).mean());assert abs(accuracy-evaluation[name])<1e-7
         checked+=1
     frame=pd.read_csv(root/'outcomes.csv')

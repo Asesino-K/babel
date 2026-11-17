@@ -1,0 +1,282 @@
+[
+  {
+    "pair": 11,
+    "arm": "observation",
+    "native": 0.23749999701976776,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "interaction",
+    "native": 0.3958333432674408,
+    "foreign": 0.8333333134651184,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "teaching",
+    "native": 0.21458333730697632,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "teaching_replay25",
+    "native": 0.5854166746139526,
+    "foreign": 0.96875,
+    "eligible": false
+  },
+  {
+    "pair": 23,
+    "arm": "observation",
+    "native": 0.6875,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 23,
+    "arm": "interaction",
+    "native": 0.625,
+    "foreign": 0.7583333253860474,
+    "eligible": false
+  },
+  {
+    "pair": 23,
+    "arm": "teaching",
+    "native": 0.6958333253860474,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 23,
+    "arm": "teaching_replay25",
+    "native": 0.7041666507720947,
+    "foreign": 0.9979166388511658,
+    "eligible": false
+  },
+  {
+    "pair": 37,
+    "arm": "observation",
+    "native": 0.5604166388511658,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 37,
+    "arm": "interaction",
+    "native": 0.6979166865348816,
+    "foreign": 0.8374999761581421,
+    "eligible": false
+  },
+  {
+    "pair": 37,
+    "arm": "teaching",
+    "native": 0.48750001192092896,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 37,
+    "arm": "teaching_replay25",
+    "native": 0.78125,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 41,
+    "arm": "observation",
+    "native": 0.543749988079071,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 41,
+    "arm": "interaction",
+    "native": 0.5479166507720947,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 41,
+    "arm": "teaching",
+    "native": 0.5354166626930237,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 41,
+    "arm": "teaching_replay25",
+    "native": 0.7333333492279053,
+    "foreign": 0.8833333253860474,
+    "eligible": false
+  },
+  {
+    "pair": 53,
+    "arm": "observation",
+    "native": 0.14166666567325592,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 53,
+    "arm": "interaction",
+    "native": 0.4833333194255829,
+    "foreign": 0.5645833611488342,
+    "eligible": false
+  },
+  {
+    "pair": 53,
+    "arm": "teaching",
+    "native": 0.08541666716337204,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 53,
+    "arm": "teaching_replay25",
+    "native": 0.5333333611488342,
+    "foreign": 0.9937499761581421,
+    "eligible": false
+  },
+  {
+    "pair": 67,
+    "arm": "observation",
+    "native": 0.4020833373069763,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 67,
+    "arm": "interaction",
+    "native": 0.4937500059604645,
+    "foreign": 0.6083333492279053,
+    "eligible": false
+  },
+  {
+    "pair": 67,
+    "arm": "teaching",
+    "native": 0.5604166388511658,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 67,
+    "arm": "teaching_replay25",
+    "native": 0.731249988079071,
+    "foreign": 0.9854166507720947,
+    "eligible": false
+  },
+  {
+    "pair": 79,
+    "arm": "observation",
+    "native": 0.40625,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 79,
+    "arm": "interaction",
+    "native": 0.5666666626930237,
+    "foreign": 0.7250000238418579,
+    "eligible": false
+  },
+  {
+    "pair": 79,
+    "arm": "teaching",
+    "native": 0.5729166865348816,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 79,
+    "arm": "teaching_replay25",
+    "native": 0.7520833611488342,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 83,
+    "arm": "observation",
+    "native": 0.6000000238418579,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 83,
+    "arm": "interaction",
+    "native": 0.6499999761581421,
+    "foreign": 0.6708333492279053,
+    "eligible": false
+  },
+  {
+    "pair": 83,
+    "arm": "teaching",
+    "native": 0.668749988079071,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 83,
+    "arm": "teaching_replay25",
+    "native": 0.7833333611488342,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 97,
+    "arm": "observation",
+    "native": 0.4749999940395355,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 97,
+    "arm": "interaction",
+    "native": 0.6041666865348816,
+    "foreign": 0.6666666865348816,
+    "eligible": false
+  },
+  {
+    "pair": 97,
+    "arm": "teaching",
+    "native": 0.4749999940395355,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 97,
+    "arm": "teaching_replay25",
+    "native": 0.7479166388511658,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 109,
+    "arm": "observation",
+    "native": 0.28958332538604736,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 109,
+    "arm": "interaction",
+    "native": 0.3333333432674408,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 109,
+    "arm": "teaching",
+    "native": 0.2979166805744171,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 109,
+    "arm": "teaching_replay25",
+    "native": 0.7479166388511658,
+    "foreign": 0.9937499761581421,
+    "eligible": false
+  }
+]

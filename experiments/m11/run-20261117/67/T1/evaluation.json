@@ -1,0 +1,18 @@
+{
+  "pair": 67,
+  "strategy": "T1",
+  "split": "seen",
+  "initial_native": 1.0,
+  "initial_foreign": 0.15416666865348816,
+  "native": 0.9166666865348816,
+  "foreign": 0.5916666388511658,
+  "average": 0.7541666626930237,
+  "forgetting": 0.08333331346511841,
+  "novel": 0.4416666626930237,
+  "novel_target": 0.2072072072072072,
+  "diversity": 0.765625,
+  "budget": 64,
+  "foreign_auc": 0.42145181354135275,
+  "first_80_step": null,
+  "right_censored_80": true
+}

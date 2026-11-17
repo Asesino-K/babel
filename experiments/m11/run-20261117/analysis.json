@@ -1,0 +1,18 @@
+{
+  "pairs": 9,
+  "split_counts": {
+    "seen": 6,
+    "unseen": 3
+  },
+  "strategies": [
+    "T0",
+    "T0_information",
+    "T1",
+    "T2",
+    "T3",
+    "T3_no_history",
+    "T3_static"
+  ],
+  "total_evaluation_student_updates": 4032,
+  "teacher_errors": 0
+}

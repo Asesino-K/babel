@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "configs/m11_teaching.yaml": "aa87b32646be3cdd078318531672cc2c7762dd46f384ea47afabd90b7d4825c9",
+    "src/babel/teaching.py": "c36391314830ba4823e4485789896a2f49f10390b93663a1a2fb2c0c575f7252",
+    "scripts/m11_teach.py": "e3fb9eb4d5ac2aa6203abc5e5a4f41dcab681bb1ad8d24df4d90dd1f6740667d",
+    "outputs/m2-cea0c4a9c0e3/pairs.json": "1a0980a17642c743724b681e15a1f05ed79746bd69a61a2716e476f1a7276c68",
+    "outputs/m2-cea0c4a9c0e3/m1-b58cc1314f5f/checkpoint.pt": "aeb82e5cafe4c36b32c3d62a1ae1bc6d3708e8e0d5e5b5a7f820f85d16fa0252",
+    "outputs/m2-cea0c4a9c0e3/m1-d9e230218cc2/checkpoint.pt": "3c7d2531f4cdb3204e9170ae49fc1048a1fe178f8b5db00fd1417a6ecc05aebf",
+    "experiments/m9/forgetting/run-e613d3aaf4/11-AB/id_correct/5000.pt": "60e25b1e85d5272fb4bd3a831de172074da192051a7c97ab073eb99d9abdb4d5"
+  },
+  "python": "3.13.13",
+  "torch": "2.12.1",
+  "config": {
+    "pairs": "outputs/m2-cea0c4a9c0e3/pairs.json",
+    "m9": "experiments/m9/forgetting/run-e613d3aaf4",
+    "m10": "experiments/m10/run-20261116",
+    "qualification_accuracy": 0.9,
+    "qualification_size": 480,
+    "pool_size": 120,
+    "choice_size": 8,
+    "budget": 64,
+    "pilot_budget": 16,
+    "meta_episodes": 12,
+    "meta_training_pairs": 6,
+    "student_lr": 0.001,
+    "policy_lr": 0.01,
+    "validation_size": 72,
+    "test_size": 240,
+    "novel_size": 480,
+    "seed": 110017,
+    "bootstrap_resamples": 2000,
+    "max_cpu_minutes": 20,
+    "max_storage_mb": 2048
+  },
+  "initial_policy": "ca891e4a5205e2a17b5f592b4b8d45207faba649be46b3e9fa1c593350bcd278",
+  "final_policy": "312c800afc39057ade30963d2a060c687bddef0f22ce1d029af9b285134c58c4",
+  "training_pairs": [
+    11,
+    23,
+    37,
+    41,
+    53,
+    67
+  ],
+  "strategy_information": "All arms query the same8-scene uncertainty panel per step; T0_information matches T0 and is an exact negative control. T3 features exclude identities, seeds, targets and final outcomes."
+}

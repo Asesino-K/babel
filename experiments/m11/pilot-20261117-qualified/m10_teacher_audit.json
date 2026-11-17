@@ -1,0 +1,30 @@
+[
+  {
+    "pair": 11,
+    "arm": "observation",
+    "native": 0.23749999701976776,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "interaction",
+    "native": 0.3958333432674408,
+    "foreign": 0.8333333134651184,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "teaching",
+    "native": 0.21458333730697632,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 11,
+    "arm": "teaching_replay25",
+    "native": 0.5854166746139526,
+    "foreign": 0.96875,
+    "eligible": false
+  }
+]

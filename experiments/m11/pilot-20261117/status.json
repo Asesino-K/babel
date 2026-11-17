@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "stage": "input_validation",
+  "reason": "Balanced panel size must be a multiple of24; no model trained."
+}

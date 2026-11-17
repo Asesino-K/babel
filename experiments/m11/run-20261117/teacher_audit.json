@@ -1,0 +1,62 @@
+[
+  {
+    "pair": 11,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 23,
+    "native": 0.9208333492279053,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 37,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 41,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 53,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 67,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 79,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 83,
+    "native": 0.8916666507720947,
+    "foreign": 1.0,
+    "eligible": false
+  },
+  {
+    "pair": 97,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  },
+  {
+    "pair": 109,
+    "native": 1.0,
+    "foreign": 1.0,
+    "eligible": true
+  }
+]
