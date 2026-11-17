@@ -1,0 +1,28 @@
+{
+  "python": "3.13.13",
+  "platform": "macOS-27.3-arm64-arm-64bit-Mach-O",
+  "torch": "2.12.1",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "pyyaml": "6.0.3",
+  "cpu_threads": 1,
+  "deterministic_algorithms": true,
+  "result_commit": "595cd66",
+  "source_hashes": {
+    "src/babel/agents.py": "b857100096493cb453f5f7e5d580a3ab6c7715be40830f9ef39327efbf5a5dfd",
+    "src/babel/data.py": "b64fd55729c09e39fc707d5eac95b25b49a83276ead041c511ff923d133dc458",
+    "src/babel/audit.py": "0a890810792982153b35059fdacfc50bf674071adeb48382a226ca9fee21980c",
+    "src/babel/partner_receiver.py": "b9cde19f4fc150bbeb0c3275b9e6ca73e8c511c31fdd994d810b611366acfdb6",
+    "src/babel/acquisition.py": "ff65c60cfb925f951793174b57027c8e09fdda91b5bad466f9602670d034a5e7",
+    "src/babel/contact.py": "ebb8e366519c724fae568b511025b881c2a65df88637f872ee5f77f28fc24f34",
+    "src/babel/teaching.py": "c36391314830ba4823e4485789896a2f49f10390b93663a1a2fb2c0c575f7252",
+    "scripts/m11_teach.py": "7b9df895101e3ce0f48501ffb5a63a91b1c6fe919c597ae98384bf6c45896479",
+    "scripts/m11_verify.py": "c3a300d4c58a230bb3f7b740ead2d3cedc7b8c6f30b1bdd74545e0c31c42b5fa",
+    "scripts/m11_analyze.py": "10662285485671400517ee996f8bc21bf1a98dd937d565b17042fe6546ff3a06"
+  },
+  "tests": {
+    "python": 104,
+    "frontend": 45
+  },
+  "historical_artifacts_modified": false
+}
