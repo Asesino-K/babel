@@ -1,0 +1,443 @@
+[
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "no_message",
+    "mean": 0.2484375,
+    "low": 0.240234375,
+    "high": 0.256640625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "no_spatial",
+    "mean": 0.375,
+    "low": 0.334765625,
+    "high": 0.425390625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "normal",
+    "mean": 0.375390625,
+    "low": 0.3390625,
+    "high": 0.41640625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "position0",
+    "mean": 0.36796875,
+    "low": 0.33203125,
+    "high": 0.41328125,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "position1",
+    "mean": 0.36640625,
+    "low": 0.3203125,
+    "high": 0.41796875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "position2",
+    "mean": 0.3390625,
+    "low": 0.29765625,
+    "high": 0.390234375,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "attribute",
+    "control": "shuffled",
+    "mean": 0.244921875,
+    "low": 0.231640625,
+    "high": 0.25703125,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "no_message",
+    "mean": 0.24375,
+    "low": 0.23203125,
+    "high": 0.2546875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "no_spatial",
+    "mean": 0.775390625,
+    "low": 0.7703125,
+    "high": 0.779296875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "normal",
+    "mean": 0.77421875,
+    "low": 0.76484375,
+    "high": 0.78671875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "position0",
+    "mean": 0.72421875,
+    "low": 0.691796875,
+    "high": 0.75390625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "position1",
+    "mean": 0.7546875,
+    "low": 0.738671875,
+    "high": 0.770703125,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "position2",
+    "mean": 0.67890625,
+    "low": 0.634765625,
+    "high": 0.719921875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "iid",
+    "control": "shuffled",
+    "mean": 0.246875,
+    "low": 0.226171875,
+    "high": 0.266796875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "no_message",
+    "mean": 0.255859375,
+    "low": 0.244140625,
+    "high": 0.2671875,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "no_spatial",
+    "mean": 0.778515625,
+    "low": 0.761328125,
+    "high": 0.795703125,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "normal",
+    "mean": 0.7890625,
+    "low": 0.781640625,
+    "high": 0.798828125,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "position0",
+    "mean": 0.7390625,
+    "low": 0.71015625,
+    "high": 0.762890625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "position1",
+    "mean": 0.764453125,
+    "low": 0.737109375,
+    "high": 0.797265625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "position2",
+    "mean": 0.6703125,
+    "low": 0.60703125,
+    "high": 0.72890625,
+    "seeds": 5
+  },
+  {
+    "arm": "curriculum",
+    "split": "relation",
+    "control": "shuffled",
+    "mean": 0.24140625,
+    "low": 0.23203125,
+    "high": 0.251953125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "no_message",
+    "mean": 0.251171875,
+    "low": 0.241015625,
+    "high": 0.265234375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "no_spatial",
+    "mean": 0.45703125,
+    "low": 0.358984375,
+    "high": 0.535546875,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "normal",
+    "mean": 0.458203125,
+    "low": 0.3671875,
+    "high": 0.5421875,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "position0",
+    "mean": 0.3578125,
+    "low": 0.305859375,
+    "high": 0.400390625,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "position1",
+    "mean": 0.408203125,
+    "low": 0.341796875,
+    "high": 0.451953125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "position2",
+    "mean": 0.41640625,
+    "low": 0.346484375,
+    "high": 0.47578125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "attribute",
+    "control": "shuffled",
+    "mean": 0.2421875,
+    "low": 0.21953125,
+    "high": 0.2609375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "no_message",
+    "mean": 0.246484375,
+    "low": 0.234765625,
+    "high": 0.25859375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "no_spatial",
+    "mean": 0.795703125,
+    "low": 0.765625,
+    "high": 0.824609375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "normal",
+    "mean": 0.812890625,
+    "low": 0.784765625,
+    "high": 0.840234375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "position0",
+    "mean": 0.5796875,
+    "low": 0.399609375,
+    "high": 0.699609375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "position1",
+    "mean": 0.69375,
+    "low": 0.56484375,
+    "high": 0.770703125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "position2",
+    "mean": 0.751953125,
+    "low": 0.7046875,
+    "high": 0.7875,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "iid",
+    "control": "shuffled",
+    "mean": 0.25703125,
+    "low": 0.2359375,
+    "high": 0.27578125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "no_message",
+    "mean": 0.24765625,
+    "low": 0.236328125,
+    "high": 0.258984375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "no_spatial",
+    "mean": 0.79609375,
+    "low": 0.76796875,
+    "high": 0.824609375,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "normal",
+    "mean": 0.8109375,
+    "low": 0.774609375,
+    "high": 0.84921875,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "position0",
+    "mean": 0.557421875,
+    "low": 0.3890625,
+    "high": 0.66796875,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "position1",
+    "mean": 0.662109375,
+    "low": 0.562109375,
+    "high": 0.733203125,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "position2",
+    "mean": 0.73125,
+    "low": 0.675390625,
+    "high": 0.78515625,
+    "seeds": 5
+  },
+  {
+    "arm": "direct",
+    "split": "relation",
+    "control": "shuffled",
+    "mean": 0.24609375,
+    "low": 0.22890625,
+    "high": 0.262890625,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "no_message",
+    "mean": 0.333203125,
+    "low": 0.32421875,
+    "high": 0.341796875,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "no_spatial",
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "normal",
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "position0",
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "position1",
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "position2",
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "seeds": 5
+  },
+  {
+    "arm": "simple",
+    "split": "iid",
+    "control": "shuffled",
+    "mean": 0.333984375,
+    "low": 0.3203125,
+    "high": 0.346875,
+    "seeds": 5
+  }
+]

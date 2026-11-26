@@ -1,0 +1,7 @@
+{
+  "python": "3.13.13",
+  "torch": "2.12.1",
+  "threads": 1,
+  "deterministic": true,
+  "tests": 108
+}

@@ -1,0 +1,1952 @@
+[
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 2,
+    "message": [
+      7,
+      6,
+      6
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 4,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 6,
+    "message": [
+      9,
+      6,
+      6
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 10,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 11,
+    "message": [
+      7,
+      6,
+      6
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      7,
+      7,
+      6
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      10,
+      10,
+      13
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 6,
+    "message": [
+      7,
+      10,
+      10
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 7,
+    "message": [
+      7,
+      6,
+      6
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 3,
+    "message": [
+      10,
+      13,
+      13
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 18,
+    "message": [
+      6,
+      6,
+      6
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 19,
+    "message": [
+      13,
+      13,
+      13
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 21,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 22,
+    "message": [
+      9,
+      9,
+      9
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "relation",
+    "index": 0,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "relation",
+    "index": 1,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "relation",
+    "index": 3,
+    "message": [
+      14,
+      10,
+      14
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "relation",
+    "index": 16,
+    "message": [
+      11,
+      11,
+      7
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "relation",
+    "index": 19,
+    "message": [
+      0,
+      0,
+      11
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      11,
+      11,
+      7
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 7,
+    "message": [
+      11,
+      11,
+      7
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "iid",
+    "index": 2,
+    "message": [
+      11,
+      7,
+      11
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "iid",
+    "index": 12,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "iid",
+    "index": 19,
+    "message": [
+      11,
+      11,
+      0
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "iid",
+    "index": 21,
+    "message": [
+      0,
+      0,
+      0
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 11,
+    "arm": "direct",
+    "split": "iid",
+    "index": 27,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 3,
+    "message": [
+      12,
+      12,
+      5
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 12,
+    "message": [
+      12,
+      7,
+      12
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 16,
+    "message": [
+      5,
+      12,
+      5
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 19,
+    "message": [
+      12,
+      5,
+      5
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 20,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      2,
+      2,
+      5
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      2,
+      5,
+      2
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      11,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 8,
+    "message": [
+      11,
+      11,
+      5
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 9,
+    "message": [
+      5,
+      2,
+      5
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 2,
+    "message": [
+      11,
+      7,
+      7
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 4,
+    "message": [
+      2,
+      2,
+      5
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 6,
+    "message": [
+      11,
+      7,
+      7
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 7,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 18,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "relation",
+    "index": 6,
+    "message": [
+      14,
+      15,
+      14
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "relation",
+    "index": 10,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "relation",
+    "index": 26,
+    "message": [
+      11,
+      11,
+      2
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "relation",
+    "index": 30,
+    "message": [
+      8,
+      8,
+      8
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "relation",
+    "index": 36,
+    "message": [
+      11,
+      15,
+      4
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      15,
+      4,
+      4
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      4,
+      8,
+      8
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      15,
+      4,
+      8
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 8,
+    "message": [
+      15,
+      4,
+      4
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "iid",
+    "index": 8,
+    "message": [
+      15,
+      4,
+      8
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "iid",
+    "index": 16,
+    "message": [
+      11,
+      15,
+      11
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "iid",
+    "index": 21,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "iid",
+    "index": 22,
+    "message": [
+      11,
+      2,
+      2
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 23,
+    "arm": "direct",
+    "split": "iid",
+    "index": 27,
+    "message": [
+      4,
+      4,
+      4
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 5,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 7,
+    "message": [
+      8,
+      8,
+      8
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 13,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 16,
+    "message": [
+      9,
+      9,
+      9
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 26,
+    "message": [
+      4,
+      4,
+      4
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      7,
+      7,
+      8
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      9,
+      9,
+      4
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 6,
+    "message": [
+      8,
+      15,
+      15
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 9,
+    "message": [
+      9,
+      9,
+      9
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 11,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 0,
+    "message": [
+      9,
+      9,
+      4
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 1,
+    "message": [
+      9,
+      9,
+      4
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 4,
+    "message": [
+      8,
+      8,
+      8
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 7,
+    "message": [
+      8,
+      8,
+      8
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 8,
+    "message": [
+      4,
+      4,
+      4
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "relation",
+    "index": 5,
+    "message": [
+      2,
+      5,
+      2
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "relation",
+    "index": 13,
+    "message": [
+      2,
+      5,
+      2
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "relation",
+    "index": 21,
+    "message": [
+      2,
+      2,
+      5
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "relation",
+    "index": 31,
+    "message": [
+      5,
+      5,
+      2
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "relation",
+    "index": 34,
+    "message": [
+      5,
+      5,
+      5
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      2,
+      5,
+      5
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      5,
+      2,
+      2
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      2,
+      5,
+      5
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      2,
+      5,
+      5
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 6,
+    "message": [
+      2,
+      5,
+      5
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "iid",
+    "index": 1,
+    "message": [
+      5,
+      5,
+      5
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "iid",
+    "index": 4,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "iid",
+    "index": 5,
+    "message": [
+      2,
+      5,
+      2
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "iid",
+    "index": 7,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 37,
+    "arm": "direct",
+    "split": "iid",
+    "index": 8,
+    "message": [
+      5,
+      5,
+      2
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 1,
+    "message": [
+      13,
+      13,
+      13
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 8,
+    "message": [
+      13,
+      13,
+      13
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 9,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 11,
+    "message": [
+      7,
+      7,
+      7
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 26,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      1,
+      1,
+      1
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      1,
+      1,
+      10
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      1,
+      1,
+      10
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      1,
+      10,
+      1
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 5,
+    "message": [
+      1,
+      10,
+      10
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 6,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 10,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 11,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 13,
+    "message": [
+      10,
+      10,
+      10
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "relation",
+    "index": 11,
+    "message": [
+      7,
+      2,
+      2
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "relation",
+    "index": 18,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "relation",
+    "index": 19,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "relation",
+    "index": 20,
+    "message": [
+      2,
+      2,
+      2
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "relation",
+    "index": 26,
+    "message": [
+      15,
+      15,
+      10
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      7,
+      7,
+      6
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      7,
+      7,
+      6
+    ],
+    "prediction": 3,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      7,
+      6,
+      8
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      7,
+      6,
+      8
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 5,
+    "message": [
+      10,
+      10,
+      7
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "iid",
+    "index": 6,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "iid",
+    "index": 8,
+    "message": [
+      2,
+      8,
+      8
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "iid",
+    "index": 9,
+    "message": [
+      8,
+      8,
+      2
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "iid",
+    "index": 13,
+    "message": [
+      15,
+      15,
+      15
+    ],
+    "prediction": 0,
+    "target": 1
+  },
+  {
+    "seed": 41,
+    "arm": "direct",
+    "split": "iid",
+    "index": 25,
+    "message": [
+      7,
+      6,
+      6
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 1,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 3,
+    "message": [
+      5,
+      5,
+      5
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 4,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 11,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "relation",
+    "index": 18,
+    "message": [
+      13,
+      13,
+      13
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      13,
+      13,
+      11
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      13,
+      13,
+      11
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      14,
+      0,
+      0
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      0,
+      0,
+      0
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "attribute",
+    "index": 4,
+    "message": [
+      14,
+      0,
+      0
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 1,
+    "message": [
+      5,
+      5,
+      5
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 16,
+    "message": [
+      13,
+      13,
+      13
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 18,
+    "message": [
+      11,
+      11,
+      11
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 24,
+    "message": [
+      2,
+      0,
+      0
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "curriculum",
+    "split": "iid",
+    "index": 27,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 0,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "relation",
+    "index": 1,
+    "message": [
+      1,
+      1,
+      1
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "relation",
+    "index": 3,
+    "message": [
+      9,
+      9,
+      9
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "relation",
+    "index": 4,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "relation",
+    "index": 20,
+    "message": [
+      1,
+      14,
+      1
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "relation",
+    "index": 26,
+    "message": [
+      9,
+      4,
+      4
+    ],
+    "prediction": 3,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 0,
+    "message": [
+      14,
+      11,
+      0
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 1,
+    "message": [
+      11,
+      10,
+      0
+    ],
+    "prediction": 1,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 2,
+    "message": [
+      1,
+      4,
+      11
+    ],
+    "prediction": 3,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 3,
+    "message": [
+      14,
+      4,
+      14
+    ],
+    "prediction": 1,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "attribute",
+    "index": 9,
+    "message": [
+      1,
+      0,
+      1
+    ],
+    "prediction": 2,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "iid",
+    "index": 1,
+    "message": [
+      9,
+      9,
+      0
+    ],
+    "prediction": 0,
+    "target": 2
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "iid",
+    "index": 9,
+    "message": [
+      14,
+      14,
+      10
+    ],
+    "prediction": 1,
+    "target": 3
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "iid",
+    "index": 11,
+    "message": [
+      14,
+      14,
+      4
+    ],
+    "prediction": 2,
+    "target": 1
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "iid",
+    "index": 23,
+    "message": [
+      1,
+      1,
+      0
+    ],
+    "prediction": 2,
+    "target": 0
+  },
+  {
+    "seed": 53,
+    "arm": "direct",
+    "split": "iid",
+    "index": 27,
+    "message": [
+      14,
+      14,
+      14
+    ],
+    "prediction": 2,
+    "target": 3
+  }
+]

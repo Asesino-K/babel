@@ -1,0 +1,6 @@
+{
+  "src/babel/compositional.py": "d83b3bbf612916d7aa5d4c98f5b6c3cb5c0751bbb37474fee0b5a10b11603634",
+  "src/babel/agents.py": "b857100096493cb453f5f7e5d580a3ab6c7715be40830f9ef39327efbf5a5dfd",
+  "scripts/v3_compositional.py": "69114d1f70c204208dbf9b80207852be4048640feea9e1f4cd8d5ea2fcd68064",
+  "configs/v3_compositional.yaml": "581732f48fc34505a96b3c50ce196d1d4be845571e302891ddfbc91a47186c67"
+}

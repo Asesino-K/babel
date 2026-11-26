@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    53
+  ],
+  "hidden": 64,
+  "vocabulary": 16,
+  "length": 3,
+  "updates": 900,
+  "pilot_updates": 90,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "train_size": 1024,
+  "validation_size": 256,
+  "test_size": 512,
+  "bootstrap_resamples": 2000,
+  "max_cpu_minutes": 20
+}
